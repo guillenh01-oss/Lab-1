@@ -1,0 +1,25 @@
+
+A. Description
+    1. Hector Guillen
+    2. Juoinr Year
+    3. Computer Science / IT
+    4. No work experience yet 
+    5. I love to bowl, I have one pet named rocky, he's a pitbull
+    
+B. From the text 
+    1. What is HTTP? A HTTP is the foundation of a webpage using a hypertext link, the process of communcarion between 
+the clinet and server.
+    2. What is HTML? A HTML Provides the context that gives the webpage structure (text, viedos, forms, and more)
+    3. Describe the process of requesting a web page from a web server ?
+the process of requesting a web page from entering the URL into the browser, this then will start the protocal of HTTP
+The DNS Resolution, where the browser finds the IP address, TCP Connection, allowing the it to connect with to the web 
+server between the client and serve to a reliable connection. before any data gets exchanged it turns everything gets 
+encrypt, The HTTP is reuested, server processing and response, The web server receives the HTTP request, goes into a 
+status code for headers
+and other requested content. 
+    4. What is the difference between a regular tag and an empty tag?
+a regular tag is able to include opening tag, closing tag, and a inner constan, 
+while an emoty tag is a single tag that has no closing tag nor hold any inner contnt
+    5. What does the term white space collapsing mean?
+A white spacea collasping is the way a browser behavior, this will indicate a collapsible element. 
+    
